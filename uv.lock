@@ -622,7 +622,7 @@ dev = [
     { name = "prek" },
     { name = "pytest" },
     { name = "ruff" },
-    { name = "ty" },
+    { name = "ty", specifier = ">=1.0" },
 ]
 
 [[package]]
