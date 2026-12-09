@@ -40,7 +40,7 @@ repos:
       - id: prettier
         types_or: [markdown, yaml]
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
   - repo: https://github.com/astral-sh/uv-pre-commit
@@ -50,7 +50,7 @@ repos:
   # Auto-syncs rev pins in this file with versions resolved in uv.lock.
   # Placed after uv-lock so it sees a current lockfile.
   - repo: https://github.com/tsvikas/sync-with-uv
-    rev: v0.6.0
+    rev: v0.7.0
     hooks:
       - id: sync-with-uv
   - repo: local
