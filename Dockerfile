@@ -27,11 +27,18 @@ FROM python:3.15-slim-trixie
 # Python executable must be the same, e.g., using `python:3.11-slim-trixie`
 # will fail.
 
+# Setup a non-root user
+RUN groupadd --system --gid 999 app \
+ && useradd --system --gid 999 --uid 999 --create-home app
+
 # Copy the application from the builder
 COPY --from=builder --chown=app:app /app /app
 
 # Place executables in the environment at the front of the path
 ENV PATH="/app/.venv/bin:$PATH"
+
+# Use the non-root user to run our application
+USER app
 
 WORKDIR /app
 
