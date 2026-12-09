@@ -21,5 +21,5 @@ jobs:
       contents: read
     uses: Komorebi-AI/github-actions/.github/workflows/prek.yml@main
     with:
-      uv-version: 0.13.9
+      uv-version: 0.13.13
       debug-enabled: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
