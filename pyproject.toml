@@ -127,6 +127,6 @@ dev = [
     "ruff",
     "prek",
     "ipykernel",
-    "ty",
+    "ty>=1.0",
     "deptry>=0.25",
 ]
