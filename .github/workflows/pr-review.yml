@@ -1,0 +1,17 @@
+name: PR review
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  issue_comment: # zizmor: ignore[dangerous-triggers] /code-review: the shared workflow accepts it only from org members on non-fork PRs and runs no PR code
+    types: [created]
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: write
+
+jobs:
+  code-review:
+    uses: Komorebi-AI/github-actions/.github/workflows/code-review.yml@main
+    secrets: inherit # zizmor: ignore[secrets-inherit] the shared workflow uses CODE_REVIEW_OPENAI_API_KEY and REVIEW_APP_*
