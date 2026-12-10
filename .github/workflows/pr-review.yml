@@ -3,7 +3,7 @@ name: PR review
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
-  issue_comment: # zizmor: ignore[dangerous-triggers] /code-review: the shared workflow accepts it only from org members on non-fork PRs and runs no PR code
+  issue_comment: # zizmor: ignore[dangerous-triggers] /doraemon commands: the shared workflow accepts it only from org members on non-fork PRs and runs no PR code
     types: [created]
 
 permissions:
