@@ -21,7 +21,7 @@ Conveniently, a set of workflows via Github Actions are already installed:
 - `pytest`: automatically discover and runs tests in `tests/`
 - `pr-review`: review each PR with pi through the shared [`code-review`](https://github.com/Komorebi-AI/github-actions#code-review) workflow
 
-Additionally, [Dependabot](https://docs.github.com/code-security/dependabot) is configured to open PRs weekly that keep the GitHub Actions used in these workflows up to date.
+Additionally, [Dependabot](https://docs.github.com/code-security/dependabot) is configured to open PRs weekly that keep the GitHub Actions used in these workflows up to date, and the digest of the Python base image in the `Dockerfile`.
 
 Tools:
 
