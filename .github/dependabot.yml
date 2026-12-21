@@ -10,3 +10,19 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+
+  # Runtime image in the Dockerfile, pinned by digest: each rebuild of its tag
+  # (Python or Debian security fixes) comes as a PR. Python minor/major upgrades
+  # are done by hand. The uv builder image follows uv_version with the rest of
+  # the uv pins, so Dependabot leaves it alone.
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    ignore:
+      - dependency-name: "python"
+        update-types:
+          ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: "astral-sh/uv"
